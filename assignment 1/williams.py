@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 def generate_ascii():
     for row in range(1, 26):
         line = ""

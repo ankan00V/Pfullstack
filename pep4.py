@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 abc=(1,3,5,7,9,8,6,4,2,0)
 for var in abc:

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Example 1: Shape abstraction
 from abc import ABC, abstractmethod
 

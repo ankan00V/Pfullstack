@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # class Camera:
 #     def __init__(self,pixel):
 #         self.pixel = pixel

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 #simple inheritance
 
 #create a class person with attributes name and method display()

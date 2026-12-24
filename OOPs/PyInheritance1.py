@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Step 1: Define a class names 'Car' with attributes# class Car:
 class Car:
     def __init__(self,make,model,year):

@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 #hierarchial inheritance
 #create a parent class payment and child classes upi, creditcard, cash
 #implement a method in paymentto pay amount and specific methods in each child for payment type

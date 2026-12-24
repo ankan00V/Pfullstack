@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 t1 = (10,20)
 print(t1)
 # t1.append(7)   Error

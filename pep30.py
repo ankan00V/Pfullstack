@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 #create a class device that turns on, inherit it into mobile that can make calls
 #then inherit mobile into smartphone that can run apps
 class device:

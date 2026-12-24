@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # class RollsRoyce:
 #     def __init__(self,engine,comfort):
 #         self.engine = engine

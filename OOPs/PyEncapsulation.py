@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # 1. Create a Student class where marks are private and accessed using getter method
 # class Student:
 #     def __init__(self, name, marks):

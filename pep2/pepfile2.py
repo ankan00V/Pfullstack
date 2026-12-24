@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 #Create a base class University. Derive Student and Teacher from it. 
 #Then create TeachingAssistant that inherits from both Student and Teacher 
 #and implements methods for studying, teaching, and assisting.

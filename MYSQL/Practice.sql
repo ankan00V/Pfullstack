@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 mysql> use college;
 Reading table information for completion of table and column names
 You can turn off this feature to get a quicker startup with -A

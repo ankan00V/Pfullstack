@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # class Person:
 #     def __init__(self,name):
 #         self.name = name

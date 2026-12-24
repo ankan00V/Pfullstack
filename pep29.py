@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 #add class person and employee
 #create a class manager that inherits from both
 #add methods to show personal info and job info

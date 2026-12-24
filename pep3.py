@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # 1. Create an abstract class Animal with abstract method sound() and implement it in Dog class.
 from abc import ABC, abstractmethod
 class animal(ABC):

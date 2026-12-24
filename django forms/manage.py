@@ -1,4 +1,7 @@
 #!/usr/bin/python3
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """Django's command-line utility for administrative tasks."""
 import os
 import sys
